@@ -4,7 +4,7 @@
   "title": "Claude Usage",
   "description": "See your Claude plan usage limits (session and weekly) as widgets in Root Search",
   "icon": "icon.png",
-  "author": "dan",
+  "author": "dnn",
   "platforms": [
     "macOS"
   ],
